@@ -1,0 +1,9 @@
+# Ignore build output and VCS files
+/target
+.git
+.gitignore
+.idea
+*.iml
+.DS_Store
+# Maven wrapper cache not needed for container build
+.mvn
